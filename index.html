@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6ee"><meta name="description" content="Lightweight Fern Lesson Studio design demo.">
+<meta name="robots" content="noindex, nofollow">
+<title>Fern Lesson Studio · Design Demo</title>
+<link rel="icon" href="./fern-mark.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light;--paper:#f4f6ee;--white:#fffef8;--forest:#17372b;--leaf:#d9ebae;--ink:#192e25;--mute:#496053;--line:#d5dfcd}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font:16px/1.48 system-ui,sans-serif;color:var(--ink);background:var(--paper)}a,button,select{font:inherit;color:inherit}button,select{min-height:44px}button{cursor:pointer}button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #2c7558;outline-offset:4px}button{border:1px solid var(--line);border-radius:10px;padding:.64rem 1rem;background:var(--white);font-weight:700}.primary{background:var(--forest);color:white;border-color:var(--forest)}.bar,main,footer{max-width:1040px;margin:auto;padding:1rem}.bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:.6rem;font:700 1.5rem Georgia,serif}.brand img{display:block}.kicker{font:750 .75rem/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0}.badge{font-weight:650;font-size:.84rem;color:#42634a;background:#e1ebd9;border-radius:99px;padding:.4rem .75rem}.hero{isolation:isolate;position:relative;overflow:hidden;border-radius:24px;background:var(--forest);color:white;padding:clamp(1.5rem,6vw,3.5rem);min-height:17rem;display:grid;align-items:center}.hero img{position:absolute;z-index:-1;right:0;bottom:-7%;width:50%;min-width:245px;opacity:.75;pointer-events:none}.hero>.copy{max-width:560px}.hero .kicker{color:var(--leaf)}h1,h2{font-family:Georgia,serif;line-height:1.05;letter-spacing:-.03em;margin:.47rem 0 .7rem}h1{font-weight:400;font-size:clamp(2.65rem,7vw,5rem)}h1 em{color:var(--leaf)}h2{font-size:clamp(1.8rem,4vw,2.55rem)}h3{margin:.2rem 0 .6rem;font-size:1.2rem}.hero p:last-child{max-width:380px;margin:.65rem 0 0;color:#e3ede0}.demo-note{font-size:.95rem;color:var(--mute);margin:.6rem 0 1.2rem}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1rem}.card{background:var(--white);padding:1.15rem;border:1px solid var(--line);border-radius:16px}.kit{background:#e6edd9}.fields{display:grid;grid-template-columns:1.5fr 1fr;gap:.65rem}label{display:grid;gap:.3rem;font-weight:660}select{border:1px solid var(--line);border-radius:8px;background:#f9faf4;padding:.5rem;width:100%}.muted{color:var(--mute)}.sample{margin-top:1.3rem}.sample p{margin:.15rem 0}.sample button{margin-top:.6rem}.learner .hero{background:var(--leaf);color:var(--ink)}.learner .hero img{opacity:.29}.learner .hero p{color:var(--forest)}.learner h1{font-family:system-ui,sans-serif;font-weight:800}.poster{margin-top:.5rem;border-radius:14px;overflow:hidden;background:#8ab9a2}.poster svg{width:100%;height:auto;display:block}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1rem}details{border:1px solid #dbd09a;border-radius:13px;padding:.8rem;background:#fff0b9}details+details{background:#faddca;border-color:#e9c3ab}summary{cursor:pointer;font-weight:750;padding:.38rem}summary + p{margin-bottom:.3rem}.options{display:flex;gap:.4rem;flex-wrap:wrap}footer{color:var(--mute);border-top:1px solid var(--line);font-size:.9rem}.skip{position:absolute;top:-120px}.skip:focus{top:.3rem;z-index:3;background:white;padding:.65rem}@media(max-width:590px){.grid,.tiles{grid-template-columns:1fr}.hero img{opacity:.25;right:-35%}.learner .hero img{opacity:.18}.bar .badge{display:none}.bar button{padding:.5rem .7rem}.bar .brand{font-size:1.25rem}}
+</style>
+</head>
+<body>
+<a href="#content" class="skip">Skip to content</a>
+<header class="bar"><span class="brand"><img src="./fern-mark.svg" width="37" height="37" alt="">Fern</span><span class="badge">DESIGN DEMO</span><button id="switch" type="button">Learner View</button></header>
+<main id="content">
+<section id="teacher" aria-label="Teacher Studio">
+<header class="hero"><img src="./fern-hero.svg" width="720" height="490" alt=""><div class="copy"><p class="kicker">Teacher Studio</p><h1 id="teacherTitle" tabindex="-1">Give a good lesson room to <em>grow.</em></h1><p>A science lesson builder preview for teachers and curious classrooms.</p></div></header>
+<p class="demo-note">Public design demo. No sign-in, production rendering, or personal data.</p>
+<h2>Build a lesson</h2>
+<div class="grid">
+<section class="card"><div class="fields"><label>Science topic<select id="topic"><option value="plants">How Plants Grow</option><option value="water">The Water Cycle</option><option value="gravity">Gravity</option><option value="volcanoes">Volcanoes</option><option value="electricity">Electricity</option></select></label><label>Learner age<select id="age"><option>6</option><option selected>7</option><option>8</option></select></label></div><p class="muted" id="ageHelp">Designed for ages 6–8.</p><button type="button" class="primary" id="sample">Preview sample lesson</button><p id="selection" aria-live="polite" class="muted"></p></section>
+<aside class="card kit"><p class="kicker">The lesson kit</p><h3>From screen to paper.</h3><p>Animated lessons · Lesson PDFs · Worksheets · Quizzes</p></aside>
+</div>
+<section class="card sample"><p class="kicker">Example in your library</p><h3>How Plants Grow</h3><p class="muted">Ages 6–8 · Sample science lesson</p><button id="open" type="button">Open learner sample</button></section>
+</section>
+<section id="learner" class="learner" aria-label="Fern Explorers" hidden>
+<header class="hero"><img src="./fern-hero.svg" width="720" height="490" alt=""><div class="copy"><p class="kicker">Fern Explorers</p><h1 id="learnerTitle" tabindex="-1">Ready to explore?</h1><p>See a seed grow. Then try a quick quiz.</p></div></header>
+<p class="demo-note">One sample activity. This page doesn’t ask for an account.</p>
+<section class="card"><h2>How Plants Grow</h2>
+<div class="poster"><svg viewBox="0 0 820 300" role="img" aria-label="Illustration of a seedling with leaves above the soil and roots below"><defs><linearGradient id="sky" x2="0%" y2="100%"><stop stop-color="#6fa9a4"/><stop offset="1" stop-color="#d9e4aa"/></linearGradient></defs><path fill="url(#sky)" d="M0 0h820v300H0z"/><circle cx="690" cy="72" r="34" fill="#ffe8a0"/><path fill="#8caa80" d="M0 166q130-104 280-44t290 14q130-57 250 2v162H0z"/><path fill="#805b42" d="M0 204h820v96H0z"/><path d="M407 204q4-51-3-107" fill="none" stroke="#3a7853" stroke-width="8"/><path fill="#6c9a55" d="M405 151q-7-47-76-58 11 47 76 58Zm2-18q12-47 81-49-19 47-81 49Z"/><path d="M407 203q-1 48 30 86m-29-45q-24 4-43 24m49-16q27-1 44 13" fill="none" stroke="#d2ac79" stroke-linecap="round" stroke-width="4"/></svg></div>
+<div class="tiles"><details><summary>Try a worksheet</summary><p>Draw a seedling. Point to its roots, stem, and leaves.</p></details><details><summary>Take a quiz</summary><p>Which part takes in water from the soil?</p><div class="options"><button type="button" data-answer="no">Leaves</button><button type="button" data-answer="yes">Roots</button></div><p id="quiz" aria-live="polite"></p></details></div>
+</section></section>
+</main>
+<footer>Fern Lesson Studio · Public look-and-feel preview. Backend features are not available in this demo.</footer>
+<script>
+'use strict';
+const e=id=>document.getElementById(id);
+function view(learner){e('teacher').hidden=learner;e('learner').hidden=!learner;e('switch').textContent=learner?'Teacher Studio':'Learner View';e(learner?'learnerTitle':'teacherTitle').focus();}
+e('switch').addEventListener('click',()=>view(e('learner').hidden));
+e('open').addEventListener('click',()=>view(true));
+const ages={plants:6,water:6,gravity:8,volcanoes:8,electricity:10};
+e('topic').addEventListener('change',()=>{const a=ages[e('topic').value];e('age').replaceChildren(...[a,a+1,a+2].map(n=>new Option(n,n)));e('ageHelp').textContent=`Designed for ages ${a}–${a+2}.`;e('selection').textContent='';});
+e('sample').addEventListener('click',()=>{if(e('topic').value==='plants'){view(true)}else{e('selection').textContent='Only How Plants Grow is available in this design demo.';}});
+document.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click',()=>{e('quiz').textContent=b.dataset.answer==='yes'?'Yes! Roots take in water.':'Try again. Think about the part below the soil.';}));
+</script>
+</body>
+</html>
